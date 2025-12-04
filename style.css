@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.login-container {
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+  padding: 2rem 2rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.left-main-container {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.left-main-container img {
+  width: 100%;
+  height: 100%;
+  /* border-radius: 2rem; */
+}
+.unleash-container {
+  background-color: black;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 4rem;
+}
+.unleash-container h1 {
+  font-size: 2.5rem;
+  color: teal;
+  font-weight: 600;
+}
+.unleash-container p {
+  font-size: 1.2rem;
+  color: teal;
+  font-weight: 400;
+}
+
+.right-main-container {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+}
+.login-form-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  background-color: teal;
+  padding: 8rem;
+  /* border-radius: 2rem; */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.login-form-container h2 {
+  font-size: 2.5rem;
+  color: black;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.6rem;
+}
+.input-group {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  /* margin-bottom: 1.5rem; */
+}
+.input-group label {
+  font-size: 1.5rem;
+  color: black;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+.input-group input {
+  /* width: 50%; */
+  background-color: turquoise;
+  padding: 0.7rem 1rem;
+  font-size: 1.2rem;
+  border: 1px solid #ccc;
+  border-radius: 0.6rem;
+  margin-bottom: 1.5rem;
+  cursor: pointer;
+  outline: none;
+  box-shadow: inset 0 0 2px rgba(0, 0, 0.1);
+}
+.forgot {
+  width: 100%;
+  text-align: right;
+  margin-bottom: 1.5rem;
+  color: turquoise;
+  font-size: 1rem;
+  font-weight: 400;
+  text-decoration: underline;
+}
+.login-button {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  font-size: 1.5rem;
+  color: black;
+  background-color: turquoise;
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+.sign-google-container {
+  width: 50%;
+  height: auto;
+  padding: 1rem 1rem;
+}
+.sign-google-container p {
+  font-size: 1rem;
+  color: black;
+  font-weight: 400;
+  text-align: center;
+  margin: 1.5rem 1.5rem;
+}
+.google-signin-button {
+  width: 100%;
+  padding: 1rem 1rem;
+  font-size: 1rem;
+  color: black;
+  background-color: turquoise;
+  border: 1px solid #ccc;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+.sign-google-container button img {
+  font-size: 1.5rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-right: 1rem;
+  border-radius: 1000rem;
+}
+.signup-link {
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  font-weight: 400;
+  color: black;
+}
+.signup-link a {
+  text-decoration: underline;
+  color: black;
+}
